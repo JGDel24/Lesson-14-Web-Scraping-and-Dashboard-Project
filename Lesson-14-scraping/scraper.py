@@ -57,7 +57,7 @@ def scrape_all_pages(driver, start_url, max_pages=10, pause=3):
 
     while True:
         page_count += 1
-        print(f"[+] Scraping page {page_count} — {driver.current_url}")
+        print(f"[+] Scrapingpage {page_count} — {driver.current_url}")
 
         data = scrape_page(driver)
         all_data.extend(data)

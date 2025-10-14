@@ -26,7 +26,7 @@ def convert_dtypes(df):
 def import_all_csvs(data_dir=DATA_DIR, db_file=DB_FILE):
     csvs = [os.path.join(data_dir, f) for f in os.listdir(data_dir) if f.endswith('.csv')]
     if not csvs:
-        print("[!] No CSV files found in", data_dir)
+        print("[!] No cSV files found in", data_dir)
         return
 
     conn = sqlite3.connect(db_file)

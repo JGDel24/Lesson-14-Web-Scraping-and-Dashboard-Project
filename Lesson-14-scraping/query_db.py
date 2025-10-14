@@ -27,7 +27,7 @@ def run_query(conn, sql):
 
 def main():
     parser = argparse.ArgumentParser(description="Query mlb_history.db", epilog=EXAMPLES, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--list", action="store_true", help="List tables in the DB")
+    parser.add_argument("-list", action="store_true", help="List tables in the DB")
     parser.add_argument("--sql", type=str, help="SQL to run (use quotes)")
     parser.add_argument("--out", type=str, help="Optional CSV path to save results")
     args = parser.parse_args()

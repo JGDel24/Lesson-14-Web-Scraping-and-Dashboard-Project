@@ -1,4 +1,4 @@
-# Lesson 14 - MLB World Series Dashboard
+ # Lesson 14 - MLB World Series Dashboard
 
 ## Overview
 This project demonstrates web scraping, data cleaning, and interactive dashboards using Python. The goal was to scrape MLB historical World Series results, process the data, and visualize it in a Streamlit dashboard.

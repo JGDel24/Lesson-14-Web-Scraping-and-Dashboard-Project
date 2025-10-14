@@ -4,7 +4,7 @@ import os
 
 CSV_FILE = "data/mlb_world_series.csv"
 
-# --- Load CSV ---
+# --- Load CSV --
 if not os.path.exists(CSV_FILE):
     st.error(f"CSV file not found: {CSV_FILE}")
     st.stop()
